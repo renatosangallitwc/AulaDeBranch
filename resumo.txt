@@ -1,0 +1,3 @@
+1. Aprendi o que é git branch feature-login que é para criar uma branch
+2. Aprendi sobre o git checkout feature-login que é para criar e mudar
+3. Aprendi que git branch mostra o histórico
